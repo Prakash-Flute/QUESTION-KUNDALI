@@ -1,0 +1,36 @@
+Q-KUNDALI NOTE — SOURCE UPDATE
+================================
+
+What changed
+------------
+1. Replaced the invalid 2-byte placeholder at
+   app/src/main/res/drawable/ic_bubblelog_app.png
+   with a valid 512x512 PNG made from the image supplied for this update.
+2. Replaced the invalid 2-byte placeholder at
+   app/src/main/res/drawable/img_neon_bubble.png
+   with a valid 256x256 PNG made from the same supplied image.
+3. Regenerated both launcher icon variants (ic_launcher.png and
+   ic_launcher_round.png) at mdpi, hdpi, xhdpi, xxhdpi and xxxhdpi.
+4. Kept the existing app label: Q-KUNDALI NOTE.
+5. Kept the existing applicationId/package ID to avoid changing Android's
+   app identity: com.aistudio.bubblelog.kxpqzm.
+6. Kept the floating bubble at 48dp.
+7. Updated visible notification/description branding, CSV export filename
+   prefix, app metadata, root project name and the app-name test.
+8. Updated GitHub Actions SDK/Gradle setup for compileSdk Android 36.1.
+
+Crash finding
+-------------
+In the supplied source ZIP, both image resource files listed in items 1 and 2
+were only 2 bytes long, not valid PNG images. The Compose screen and floating
+bubble service both load img_neon_bubble.png, so decoding that resource could
+cause the app to crash during launch or when the overlay is shown. Valid PNG
+resources have now been restored under the original filenames.
+
+Build status
+------------
+This environment does not have Gradle or the Android SDK installed, so a new
+APK could not be built or run here. APK_DOWNLOAD/app-debug.apk is retained
+from the incoming ZIP and is an older, pre-update APK; do not install it as the
+updated build. Commit/push this source to the main branch and use the APK
+artifact produced by the GitHub Actions workflow after it succeeds.

@@ -42,9 +42,9 @@ class ExampleRobolectricTest {
     }
 
     @Test
-    fun `app name matches BubbleLog`() {
+    fun `app name matches Q-Kundali Note`() {
         val appName = context.getString(R.string.app_name)
-        assertEquals("BubbleLog", appName)
+        assertEquals("Q-KUNDALI NOTE", appName)
     }
 
     @Test

@@ -22,6 +22,6 @@ dependencyResolutionManagement {
   }
 }
 
-rootProject.name = "BubbleLog"
+rootProject.name = "Q-Kundali Note"
 
 include(":app")

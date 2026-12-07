@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Q-KUNDALI NOTE</string>
-    <string name="subtitle_tagline">Instant HH:MM:SS Neon Logger</string>
+    <string name="app_name">qc-note</string>
+    <string name="subtitle_tagline">Instant HH:MM:SS Note Logger</string>
     <string name="bubble_status_active">Floating Bubble Active</string>
     <string name="bubble_status_inactive">Floating Bubble Paused</string>
     <string name="bubble_status_permission_needed">Overlay Permission Required</string>
@@ -23,7 +23,7 @@
     <string name="table_col_note">SAVED NOTE / NAME</string>
     <string name="table_col_actions">ACTIONS</string>
     <string name="empty_title">No timestamps captured yet</string>
-    <string name="empty_description">Enable the Neon Floating Bubble above and tap it anytime over any app to capture exact HH:MM:SS with your note.</string>
+    <string name="empty_description">Enable the floating bubble above and tap it anytime over any app to capture exact HH:MM:SS with your note.</string>
     <string name="empty_search_title">No matching logs</string>
     <string name="empty_search_description">Try clearing your search filter to see all saved timestamps.</string>
     <string name="overlay_captured_label">CAPTURED AT</string>
@@ -34,12 +34,12 @@
     <string name="dialog_delete_title">Delete Entry?</string>
     <string name="dialog_delete_message">Remove this captured timestamp and note from your local table?</string>
     <string name="notification_channel_name">Floating Bubble Service</string>
-    <string name="notification_channel_desc">Keeps the BubbleLog floating timestamp bubble ready over other apps.</string>
-    <string name="notification_title">BubbleLog Bubble Active</string>
+    <string name="notification_channel_desc">Keeps the Q-Kundali Note floating timestamp bubble ready over other apps.</string>
+    <string name="notification_title">Q-Kundali Note Bubble Active</string>
     <string name="notification_body">Tap bubble to capture HH:MM:SS • Long-press to open table</string>
     <string name="notification_action_open">Open App</string>
     <string name="notification_action_stop">Stop Bubble</string>
-    <string name="cd_neon_bubble_icon">Neon BubbleLog floating bubble icon</string>
+    <string name="cd_neon_bubble_icon">Q-Kundali Note floating bubble icon</string>
     <string name="cd_edit_entry">Edit entry note</string>
     <string name="cd_delete_entry">Delete entry</string>
     <string name="cd_clear_search">Clear search</string>

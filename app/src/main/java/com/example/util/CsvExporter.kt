@@ -34,7 +34,7 @@ object CsvExporter {
     fun createShareableCsvUri(context: Context, entries: List<TimeLogEntry>): Uri {
         val exportDir = File(context.cacheDir, "exports").apply { mkdirs() }
         val stamp = SimpleDateFormat("yyyyMMdd_HHmmss", Locale.US).format(Date())
-        val file = File(exportDir, "bubblelog_$stamp.csv")
+        val file = File(exportDir, "qkundali_note_$stamp.csv")
         file.outputStream().use { writeCsvToStream(it, entries) }
         return FileProvider.getUriForFile(
             context,
@@ -45,7 +45,7 @@ object CsvExporter {
 
     fun defaultFileName(): String {
         val stamp = SimpleDateFormat("yyyyMMdd_HHmmss", Locale.US).format(Date())
-        return "bubblelog_$stamp.csv"
+        return "qkundali_note_$stamp.csv"
     }
 
     private fun escapeCsv(value: String): String {
