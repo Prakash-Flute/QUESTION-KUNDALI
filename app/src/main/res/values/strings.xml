@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">BubbleLog</string>
+    <string name="app_name">Q-KUNDALI NOTE</string>
     <string name="subtitle_tagline">Instant HH:MM:SS Neon Logger</string>
     <string name="bubble_status_active">Floating Bubble Active</string>
     <string name="bubble_status_inactive">Floating Bubble Paused</string>
