@@ -193,7 +193,7 @@ class FloatingBubbleService : Service() {
 
     private fun initOverlayViews() {
         val metrics = resources.displayMetrics
-        val bubbleSizePx = dpToPx(64)
+        val bubbleSizePx = dpToPx(48)
         val marginPx = dpToPx(14)
 
         collapsedX = (metrics.widthPixels - bubbleSizePx - marginPx).coerceAtLeast(0)
